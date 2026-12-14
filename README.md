@@ -24,7 +24,7 @@ I'm **Refat** — a web developer who builds **responsive, modern websites** wit
 - 🛍️ **Build for:** E-commerce brands, agencies, service businesses, personal brands & portfolios
 - 🧩 **Platforms:** Custom code (Next.js) **and** WordPress
 - 🚀 **Currently building:** **CodevWare** — a selection-based no-code website builder
-- 💼 Working at **Click Miniom**
+- 💼 Working at **Click Minion**
 
 ---
 
