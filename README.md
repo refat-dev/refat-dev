@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MD%20Refat%20Sheikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20Clean%20%26%20Maintainable%20Code&descAlignY=56&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MD%20Refat%20Sheikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Next.js%20%E2%80%A2%20WordPress&descAlignY=56&descSize=18" width="100%" alt="header"/>
 
 <a href="https://github.com/refat-dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Next.js+%E2%80%A2+WordPress;Clean+%26+Maintainable+Code;Building+Responsive+Web+Experiences;Currently+building+CodevWare" alt="Typing SVG" />
@@ -39,7 +39,7 @@ I'm **Refat** — a web developer who builds **responsive, modern websites** wit
 <img src="https://skillicons.dev/icons?i=wordpress" alt="wordpress"/>
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,netlify,postman,ps&perline=9" alt="tools"/>
 
 </div>
 
