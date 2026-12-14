@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MD%20Refat%20Sheikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Creative%20Front-End%20Developer%20%E2%80%A2%20Animated%20Websites&descAlignY=56&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MD%20Refat%20Sheikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20Clean%20%26%20Maintainable%20Code&descAlignY=56&descSize=18" width="100%" alt="header"/>
 
 <a href="https://github.com/refat-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=I+build+websites+that+move.;GSAP+%E2%80%A2+Next.js+%E2%80%A2+Three.js+%E2%80%A2+WordPress;Scroll+animations+that+feel+premium.;Fast%2C+responsive%2C+conversion-focused." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Next.js+%E2%80%A2+WordPress;Clean+%26+Maintainable+Code;Building+Responsive+Web+Experiences;Currently+building+CodevWare" alt="Typing SVG" />
 </a>
 
 <p>
@@ -18,11 +18,11 @@
 
 ### 👋 About Me
 
-I'm **Refat** — a front-end developer who turns ordinary websites into **smooth, animated, premium-feeling experiences**. I care about the details clients notice without knowing why: buttery scroll, crisp typography, motion that guides the eye, and pages that load fast on any device.
+I'm **Refat** — a web developer who builds **responsive, modern websites** with **clean & maintainable code**. I care about smooth user experience, tidy structure, and pages that look great and load fast on every device.
 
-- 🎬 **Niche:** Motion-rich websites — scroll-driven animation, page transitions, WebGL touches
+- 💻 **Core skills:** HTML · CSS · JavaScript · Next.js · WordPress
 - 🛍️ **Build for:** E-commerce brands, agencies, service businesses, personal brands & portfolios
-- 🧩 **Platforms:** Custom code (Next.js / Vue / Astro) **and** WordPress / Elementor
+- 🧩 **Platforms:** Custom code (Next.js) **and** WordPress
 - 🚀 **Currently building:** **CodevWare** — a selection-based no-code website builder
 - 💼 Working at **Click Miniom**
 
@@ -32,18 +32,14 @@ I'm **Refat** — a front-end developer who turns ordinary websites into **smoot
 
 <div align="center">
 
-**Front-End & Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxtjs,astro,svelte,tailwind,bootstrap&perline=12" alt="frontend"/>
+**Languages & Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,nextjs&perline=4" alt="languages"/>
 
-**Animation & 3D**<br/>
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
-<img src="https://img.shields.io/badge/ScrollTrigger-0AE448?style=for-the-badge&logo=greensock&logoColor=black"/>
-<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lenis-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+**CMS**<br/>
+<img src="https://skillicons.dev/icons?i=wordpress" alt="wordpress"/>
 
-**CMS, Back-End & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=wordpress,php,nodejs,express,sqlite,postgres,git,github,vite,figma,vscode&perline=11" alt="tools"/>
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="tools"/>
 
 </div>
 
@@ -74,11 +70,11 @@ I'm **Refat** — a front-end developer who turns ordinary websites into **smoot
 <tr>
 <td width="50%" valign="top">
 
-**🎞️ Motion & Interaction**
-- Scroll-triggered storytelling sections
-- Smooth scroll & page transitions
-- Text reveals, marquees, magnetic buttons
-- 3D / WebGL hero sections
+**🎨 Front-End Development**
+- Pixel-perfect HTML & CSS layouts
+- Interactive UI with JavaScript
+- Modern Next.js websites
+- Smooth animations & transitions
 
 </td>
 <td width="50%" valign="top">
@@ -87,7 +83,7 @@ I'm **Refat** — a front-end developer who turns ordinary websites into **smoot
 - Landing pages that convert
 - E-commerce storefronts
 - Agency, portfolio & personal brand sites
-- WordPress / Elementor builds
+- WordPress websites
 
 </td>
 </tr>
@@ -128,7 +124,7 @@ I'm **Refat** — a front-end developer who turns ordinary websites into **smoot
 
 <div align="center">
 
-**💬 Have a project in mind? Let's make something that moves.**
+**💬 Have a project in mind? Let's build something great together.**
 
 <img src="https://komarev.com/ghpvc/?username=refat-dev&color=8B5CF6&style=flat-square&label=Profile+Views" alt="views"/>
 
