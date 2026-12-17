@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Have a project in mind? Let's build it.">
+<defs><clipPath id="c"><rect width="1200" height="170" rx="28"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="170" fill="#ff5a36"/>
+<text x="56" y="82" font-family="'Satoshi','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="900" letter-spacing="-2" fill="#fff">Have a project in mind?</text>
+<text x="58" y="126" font-family="'Satoshi','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" fill="#fff" fill-opacity=".85">Let's build something great together.</text>
+<g transform="translate(1000 58)"><rect width="150" height="54" rx="27" fill="#0f0f12"/>
+<text x="75" y="34" text-anchor="middle" font-family="'Satoshi','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f3efe6">Say hello →</text></g>
+</g></svg>

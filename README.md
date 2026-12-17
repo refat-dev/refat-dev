@@ -1,53 +1,69 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MD%20Refat%20Sheikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Next.js%20%E2%80%A2%20WordPress&descAlignY=56&descSize=18" width="100%" alt="header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="MD Refat Sheikh, web developer. HTML, CSS, JavaScript, Next.js, WordPress.">
+</picture>
 
 <a href="https://github.com/refat-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Next.js+%E2%80%A2+WordPress;Clean+%26+Maintainable+Code;Building+Responsive+Web+Experiences;Currently+building+CodevWare" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&pause=1000&color=FF5A36&center=true&vCenter=true&width=640&lines=HTML+%C2%B7+CSS+%C2%B7+JavaScript;Next.js+%C2%B7+WordPress;Clean+and+maintainable+code;Responsive+web+experiences;Currently+building+CodevWare" alt="HTML, CSS, JavaScript, Next.js, WordPress" />
 </a>
 
 <p>
-  <a href="https://x.com/mdrefatsheikhh"><img src="https://img.shields.io/badge/X-@mdrefatsheikhh-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Bangladesh-006A4E?style=for-the-badge" alt="Bangladesh"/>
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Projects-8B5CF6?style=for-the-badge" alt="Open to work"/>
+  <a href="https://x.com/mdrefatsheikhh"><img src="https://img.shields.io/badge/X-@mdrefatsheikhh-0F0F12?style=for-the-badge&logo=x&logoColor=F3EFE6" alt="X"/></a>
+  <img src="https://img.shields.io/badge/Based_in-Bangladesh-FF5A36?style=for-the-badge&labelColor=0F0F12" alt="Based in Bangladesh"/>
+  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Projects-2E4BFF?style=for-the-badge&labelColor=0F0F12" alt="Open to freelance and projects"/>
 </p>
 
 </div>
 
----
+<br/>
 
-### 👋 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg">
+  <img src="./assets/h-about-light.svg" width="520" alt="About: Hi, I am Refat">
+</picture>
 
-I'm **Refat** — a web developer who builds **responsive, modern websites** with **clean & maintainable code**. I care about smooth user experience, tidy structure, and pages that look great and load fast on every device.
+I'm **Refat**, a web developer who builds **responsive, modern websites** with **clean and maintainable code**. I care about smooth user experience, tidy structure, and pages that look great and load fast on every device.
 
-- 💻 **Core skills:** HTML · CSS · JavaScript · Next.js · WordPress
-- 🛍️ **Build for:** E-commerce brands, agencies, service businesses, personal brands & portfolios
-- 🧩 **Platforms:** Custom code (Next.js) **and** WordPress
-- 🚀 **Currently building:** **CodevWare** — a selection-based no-code website builder
-- 💼 Working at **Click Minion**
+- **Core skills:** HTML · CSS · JavaScript · Next.js · WordPress
+- **I build for:** E-commerce brands, agencies, service businesses, personal brands and portfolios
+- **Platforms:** Custom code (Next.js) and WordPress
+- **Currently building:** [**CodevWare**](https://github.com/refat-dev/codevware), a selection-based no-code website builder
+- **Working at:** **Click Minion**
 
----
+<br/>
 
-### 🛠️ Tech Stack
+<a href="https://github.com/refat-dev/codevware">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/codevware-dark.svg">
+  <img src="./assets/codevware-light.svg" width="100%" alt="CodevWare: a selection-based no-code website builder. Niche, platform, dashboard, design, builder, SEO, launch.">
+</picture>
+</a>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg">
+  <img src="./assets/h-stack-light.svg" width="520" alt="Tech stack: What I work with">
+</picture>
 
 <div align="center">
 
-**Languages & Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,nextjs&perline=4" alt="languages"/>
-
-**CMS**<br/>
-<img src="https://skillicons.dev/icons?i=wordpress" alt="wordpress"/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,netlify,postman,ps&perline=9" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,nextjs,wordpress&perline=5&theme=dark" alt="HTML, CSS, JavaScript, Next.js, WordPress"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,netlify,postman,ps&perline=9&theme=dark" alt="Git, GitHub, VS Code, Figma, npm, Vercel, Netlify, Postman, Photoshop"/>
 
 </div>
 
----
+<br/>
 
-### 🌐 Featured Work — Live Demos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg">
+  <img src="./assets/h-work-light.svg" width="520" alt="Featured work: Live demos">
+</picture>
 
-> Every project below is a separate repo, fully animated and deployed live. Click **Live** to feel the motion.
+Every project below is a separate repo, fully animated and deployed live. Click **Live** to feel the motion.
 
 | Project | Type | Stack | Links |
 |---|---|---|---|
@@ -62,27 +78,30 @@ I'm **Refat** — a web developer who builds **responsive, modern websites** wit
 | **Brightnest** | Home cleaning service | Astro · Tailwind · GSAP | [Live](https://refat-dev.github.io/brightnest-cleaning/) · [Code](https://github.com/refat-dev/brightnest-cleaning) |
 | **Klinwerk** | Commercial cleaning | Vite · Bootstrap 5 · GSAP · Express | [Live](https://refat-dev.github.io/klinwerk-commercial-cleaning/) · [Code](https://github.com/refat-dev/klinwerk-commercial-cleaning) |
 
----
+<br/>
 
-### ✨ What I Can Build For You
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-services-dark.svg">
+  <img src="./assets/h-services-light.svg" width="520" alt="Services: What I can build for you">
+</picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🎨 Front-End Development**
-- Pixel-perfect HTML & CSS layouts
+**Front-end development**
+- Pixel-perfect HTML and CSS layouts
 - Interactive UI with JavaScript
 - Modern Next.js websites
-- Smooth animations & transitions
+- Smooth animations and transitions
 
 </td>
 <td width="50%" valign="top">
 
-**🏗️ Websites & Stores**
+**Websites and stores**
 - Landing pages that convert
 - E-commerce storefronts
-- Agency, portfolio & personal brand sites
+- Agency, portfolio and personal brand sites
 - WordPress websites
 
 </td>
@@ -90,7 +109,7 @@ I'm **Refat** — a web developer who builds **responsive, modern websites** wit
 <tr>
 <td valign="top">
 
-**⚡ Performance & Quality**
+**Performance and quality**
 - Responsive on every screen
 - Lighthouse-friendly, fast loading
 - Technical on-page SEO
@@ -99,35 +118,41 @@ I'm **Refat** — a web developer who builds **responsive, modern websites** wit
 </td>
 <td valign="top">
 
-**🧠 How I Work**
+**How I work**
 - Pixel-perfect from Figma or a reference
 - Clean, reusable components
-- Clear communication & on-time delivery
+- Clear communication and on-time delivery
 - Easy handover with documentation
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-### 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stats-dark.svg">
+  <img src="./assets/h-stats-light.svg" width="520" alt="Activity: GitHub stats">
+</picture>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=refat-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=refat-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=refat-dev&show_icons=true&hide_border=true&count_private=true&bg_color=0D0D10&title_color=FF5A36&text_color=F3EFE6&icon_color=FF5A36&border_radius=22" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=refat-dev&layout=compact&hide_border=true&langs_count=8&bg_color=0D0D10&title_color=FF5A36&text_color=F3EFE6&border_radius=22" alt="Top languages"/>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=refat-dev&theme=tokyonight&hide_border=true" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=refat-dev&hide_border=true&border_radius=22&background=0D0D10&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36&sideLabels=F3EFE6&currStreakNum=F3EFE6&sideNums=F3EFE6&dates=A29F97&stroke=2E2E36" alt="GitHub streak"/>
 </div>
 
----
+<br/>
+
+<a href="https://x.com/mdrefatsheikhh">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="Have a project in mind? Let's build something great together.">
+</picture>
+</a>
 
 <div align="center">
-
-**💬 Have a project in mind? Let's build something great together.**
-
-<img src="https://komarev.com/ghpvc/?username=refat-dev&color=8B5CF6&style=flat-square&label=Profile+Views" alt="views"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%" alt="footer"/>
-
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=refat-dev&color=FF5A36&style=flat-square&label=Profile+views" alt="Profile views"/>
+  <sub>&nbsp;·&nbsp; Styled after <a href="https://github.com/refat-dev/codevware">CodevWare</a></sub>
 </div>
