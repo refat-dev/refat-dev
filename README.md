@@ -50,7 +50,7 @@ I'm **Refat**, a web developer who builds **responsive, modern websites** with *
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nextjs,wordpress&perline=5&theme=dark" alt="HTML, CSS, JavaScript, Next.js, WordPress"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,nextjs,wordpress&perline=5&theme=dark" alt="HTML, CSS, JavaScript, Next.js, WordPress"/>&nbsp;<img src="./assets/portfolio-tools.svg" width="160" height="48" alt="React, Adobe Illustrator, Claude"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,netlify,postman,ps&perline=9&theme=dark" alt="Git, GitHub, VS Code, Figma, npm, Vercel, Netlify, Postman, Photoshop"/>
 
